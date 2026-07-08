@@ -9,7 +9,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.2.0-e74c3c" alt="Version" />
   <img src="https://img.shields.io/badge/platform-iOS%20%7C%20watchOS-blue" alt="Platform" />
   <img src="https://img.shields.io/badge/built%20with-Expo%20%2B%20SwiftUI-lightgrey" alt="Stack" />
   <img src="https://img.shields.io/badge/AI%20coach-Claude-orange" alt="AI" />
