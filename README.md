@@ -16,7 +16,7 @@
 
 ---
 
-Deezed is a Strong-style lifting tracker I built to replace my subscription, then kept going. It plans my training, runs on my wrist, and logs everything to Apple Health. The source lives in a private repo; this page tracks what it does and what ships in each release.
+Deezed is a lifting tracker I built to replace my workout tracking subscription, then kept going. It plans my training, runs on my wrist, and logs everything to Apple Health. The source lives in a private repo; this page tracks what it does and what ships in each release.
 
 ## What it does
 
